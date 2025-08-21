@@ -1,0 +1,25 @@
+@baseUrl=http://localhost:8000/api/products
+
+GET {{baseUrl}}
+
+###
+
+GET {{baseUrl}}/{{$randomInt 2 19}}
+
+###
+
+PATCH {{baseUrl}}/{{$randomInt 2 19}}
+
+{
+    "name":"Potatoes"
+}
+
+###
+
+POST {{baseUrl}}/
+{
+    "name" : "Mangoes",
+    "cat_id": "fruit",
+    "image" : "some image"
+
+}
