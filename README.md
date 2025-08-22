@@ -1,16 +1,13 @@
 # grocery_shopping_app
 
-A new Flutter project.
+A basic shopping app made in Flutter and API in Laravel php framework
 
-## Getting Started
+### Features
+ - Login/Sign-up using OTP verification (requires Twilio account to set up )
+- Cart Items and User is stored locally using Isar DB
+- Products and Categories comes from API ( easy to add more later on )
+- Ability to search through products
+- Mark/Un-mark Products as favorite
+- Dynamic Cart Items (updates in real time)
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to use
