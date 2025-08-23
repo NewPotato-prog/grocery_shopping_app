@@ -1,9 +1,9 @@
 import 'package:dio/dio.dart';
 
-// NOTE : Change localhost to 10.0.2.2 if running in emulator
+// NOTE : Change localhost to 10.0.2.2 if running in android emulator
 // change to local ip address if running in physical device
 // Don't need to change if running on native device.
-final String baseUrl = 'http://localhost:8000/api';
+final String baseUrl = 'http://10.0.2.2:8000/api';
 final dio = Dio(
   BaseOptions(
     baseUrl: baseUrl,
